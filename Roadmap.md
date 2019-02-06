@@ -3,4 +3,6 @@ TBD to enhance the experience :
 * ~~Get a remaining time feel in the rich presence on discord (enchance it from the existing one)~~
 * See if it's possible to grab a little thumbnail of the playing show and use it dynamically in the rich presence area on discord
 * add a playing/pausing status show on discord
+
+==> I'll need to seriously think about the use of discord.py API wrapper to do what's i'm doing in a cleaner way.
  
